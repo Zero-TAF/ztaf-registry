@@ -2,6 +2,7 @@
 name = "ztaf-registry"
 version = "0.1.0"
 description = "Zero-TAF registry reference: published mandates, agent entries, capability provenance, signed revocation status lists, CLI."
+license = {text = "MIT"}
 requires-python = ">=3.10"
 dependencies = ["cryptography>=42"]
 
